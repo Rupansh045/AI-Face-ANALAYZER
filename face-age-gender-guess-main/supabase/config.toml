@@ -1,0 +1,4 @@
+project_id = "pifhznarjixhokwfafmt"
+
+[functions.detect-animal]
+verify_jwt = false
